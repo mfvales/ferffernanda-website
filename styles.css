@@ -199,7 +199,7 @@ h1,h2,h3{margin:0;}
 .footer-fine{max-width:var(--wrap);margin:28px auto 0;padding-top:16px;border-top:1px solid var(--line);font-size:12px;letter-spacing:.06em;color:var(--muted);}
 
 /* ---------- schedule page ---------- */
-.studio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.studio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
 .studio{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column;}
 .studio .body{padding:26px 24px 24px;display:flex;flex-direction:column;flex:1;}
 .studio h3{font-family:var(--font-serif);font-size:26px;margin-bottom:6px;}
