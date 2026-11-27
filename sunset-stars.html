@@ -102,36 +102,46 @@ video{background:#E9E2D8}
 </section>
 
 <!-- NEXT EDITION -->
-<section id="next" style="border-top:1.5px solid #1E1A18;padding:clamp(56px,6.5vw,88px) 0">
-<div style="max-width:1312px;margin:0 auto;padding:0 clamp(20px,4.5vw,64px)">
-<p style="margin:0 0 22px;font-size:13px;font-weight:700;letter-spacing:.22em"><span style="color:#A8326A">NEXT EDITION</span> · SUN 6 DEC 2026 · NEUROSCIENCE-BACKED</p>
-<h2 style="margin:0;font-weight:900;text-transform:uppercase;font-size:clamp(34px,5.9vw,87px);line-height:.86;letter-spacing:-.03em">Sunset &amp; Stars<br>No. 02<span style="color:#A8326A">.</span></h2>
-<p style="margin:28px 0 0;font-family:'Spectral',Georgia,serif;font-size:clamp(20px,2.1vw,28px);line-height:1.2;max-width:22em">Knowing what you want is one thing. <em>But just knowing won't take you that far...</em></p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(28px,4vw,56px);margin-top:clamp(44px,5vw,72px)">
-<div>
-<p style="margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.22em;padding-bottom:12px;border-bottom:1.5px solid #1E1A18">YOU'LL LEARN</p>
-<ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:17px">
-<li>The neuroscience of how your thoughts, beliefs and habits shape what you do</li>
-<li>How to turn your 2027 vision into a mission</li>
-</ul>
-</div>
-<div>
-<p style="margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.22em;padding-bottom:12px;border-bottom:1.5px solid #1E1A18">YOU TAKE HOME</p>
-<p style="margin: 0 0 14px; font-family: 'Spectral',Georgia,serif; font-size:25px; line-height: 1.05; width: 167px">The 2027 Mission Kit</p>
-<ol style="margin:0;padding-left:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 20px;font-size:15px;font-weight:700;letter-spacing:.12em"></ol>
+<section id="next" style="background:#1E1A18;color:#FDFAF3;padding:clamp(56px,7vw,104px) 0;overflow:hidden">
+<style>
+#next .nx-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,88px);align-items:start}
+#next .nx-row{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:20px 0;border-top:1px solid rgba(253,250,243,.25)}
+#next .nx-kit-m{display:none}
+@media (max-width:860px){#next .nx-kit-d{display:none}#next .nx-kit-m{display:block}#next .nx-grid{grid-template-columns:1fr}}
+</style>
+<div style="max-width:1312px;margin:0 auto;padding:0 clamp(20px,4.5vw,64px)" class="nx-grid">
 
+<div style="display:flex;flex-direction:column;gap:22px">
+<p style="margin:0;font-size:12px;font-weight:700;letter-spacing:.22em"><span style="color:#F3C6DF">NEXT EDITION</span> · SUN 6 DEC 2026 · NEUROSCIENCE-BACKED</p>
+<h2 style="margin:0;font-weight:900;text-transform:uppercase;font-size:clamp(34px,4vw,58px);line-height:.88;letter-spacing:-.03em">Sunset &amp; Stars<br>No. 02<span style="color:#F3C6DF">.</span></h2>
+<p style="margin:2px 0 0;font-family:'Spectral',Georgia,serif;font-size:clamp(20px,2.1vw,28px);line-height:1.25;max-width:22em">Knowing what you want is one thing. <em style="color:#F3C6DF">But just knowing won't take you that far...</em></p>
+<div class="nx-kit-d" style="margin-top:clamp(12px,2vw,28px)">
+<p style="margin:0 0 14px;font-size:12px;font-weight:700;letter-spacing:.22em;color:#E9E2D8">YOU TAKE HOME</p>
+<div style="display:inline-flex;flex-direction:column;gap:10px;background:#F3C6DF;color:#1E1A18;border-radius:14px;padding:22px 26px;transform:rotate(-3deg)"><span style="font-size:11px;font-weight:700;letter-spacing:.2em;color:#A8326A">INCLUDED ✦</span><span style="font-family:'Spectral',Georgia,serif;font-size:28px;line-height:1.05">The 2027<br>Mission Kit</span></div>
 </div>
-<div>
-<p style="margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.22em;padding-bottom:12px;border-bottom:1.5px solid #1E1A18">GOOD TO KNOW</p>
+</div>
+
+<div style="display:flex;flex-direction:column">
+<p style="margin:0;padding-bottom:4px;font-size:12px;font-weight:700;letter-spacing:.22em;color:#E9E2D8">YOU'LL LEARN</p>
+<div class="nx-row"><span style="font-family:'Spectral',Georgia,serif;font-style:italic;font-size:28px;line-height:1;color:#F3C6DF">01</span><span style="font-size:19px;line-height:1.4">The neuroscience of how your thoughts, beliefs and habits shape what you do</span></div>
+<div class="nx-row" style="border-bottom:1px solid rgba(253,250,243,.25)"><span style="font-family:'Spectral',Georgia,serif;font-style:italic;font-size:28px;line-height:1;color:#F3C6DF">02</span><span style="font-size:19px;line-height:1.4">How to turn your 2027 vision into a mission</span></div>
+<div style="margin-top:clamp(28px,3vw,40px);border:1.5px dashed rgba(243,198,223,.6);border-radius:14px;padding:22px 24px">
+<p style="margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.22em;color:#F3C6DF">GOOD TO KNOW</p>
 <p style="margin:0;font-size:17px">This isn't a vision board workshop. No glue sticks on the beach.</p>
-<p style="margin:12px 0 0;color:#3E3833;font-size:15px">You get the science and the tools. You build your Mission Board afterwards, in your own time.</p>
+<p style="margin:10px 0 0;color:#E9E2D8;font-size:15px">You get the science and the tools. You build your Mission Board afterwards, in your own time.</p>
+</div>
+<div class="nx-kit-m" style="margin-top:36px">
+<p style="margin:0 0 14px;font-size:12px;font-weight:700;letter-spacing:.22em;color:#E9E2D8">YOU TAKE HOME</p>
+<div style="display:inline-flex;flex-direction:column;gap:10px;background:#F3C6DF;color:#1E1A18;border-radius:14px;padding:22px 26px;transform:rotate(-3deg)"><span style="font-size:11px;font-weight:700;letter-spacing:.2em;color:#A8326A">INCLUDED ✦</span><span style="font-family:'Spectral',Georgia,serif;font-size:28px;line-height:1.05">The 2027<br>Mission Kit</span></div>
 </div>
 </div>
+
 </div>
 </section>
 
+
 <!-- BOOK: THE TICKET -->
-<section id="book" style="border-top:1.5px solid #1E1A18;padding:clamp(56px,6.5vw,88px) 0">
+<section id="book" style="padding:clamp(56px,6.5vw,88px) 0">
 <div style="max-width:1312px;margin:0 auto;padding:0 clamp(20px,4.5vw,64px)">
 
 <!-- BOOKING -->
