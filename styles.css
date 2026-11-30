@@ -2,10 +2,8 @@
    OWN THE PLOT — ferffernanda
    Shared responsive stylesheet
    ------------------------------------------------------------
-   FONT NOTE: Inter is a stand-in for TT Norms, and Caveat is a
-   stand-in for "Ferffernanda Notes". When you have the real font
-   files, drop them in /fonts and uncomment the @font-face blocks
-   below, then change --font-sans / --font-script.
+   FONTS: TT Norms (sans), Spectral (serif), Ferffernanda Notes (script).
+   COLOURS: plum #7E2550 + pale butter #FAF3DC, same as Sunset & Stars.
    ============================================================ */
 
 @font-face{
@@ -18,24 +16,24 @@
   src:url('fonts/FerffernandaNotes-Bold.ttf') format('truetype');
   font-weight:700; font-style:normal; font-display:swap;
 }
-/* TT Norms (paid) — drop the files in /fonts and uncomment to replace Inter:
-@font-face{ font-family:'TT Norms'; src:url('fonts/TTNorms-Regular.woff2') format('woff2'); font-weight:400; font-display:swap; }
-*/
+@font-face{font-family:'TT Norms';src:url('fonts/TTNorms-Regular.otf') format('opentype');font-weight:400;font-display:swap;}
+@font-face{font-family:'TT Norms';src:url('fonts/TTNorms-Bold.otf') format('opentype');font-weight:500 700;font-display:swap;}
+@font-face{font-family:'TT Norms';src:url('fonts/TTNorms-Black.otf') format('opentype');font-weight:800 900;font-display:swap;}
 
 :root{
   --ink:#1E1A18;
   --paper:#FDFBF7;
   --cream:#FDFAF3;
-  --pink:#A8326A;
-  --soft-pink:#F3C6DF;
-  --blush:#F7E3EC;
+  --pink:#7E2550;
+  --soft-pink:#FAF3DC;
+  --blush:#FBF5E3;
   --sand:#F2E4D8;
   --support:#3E3833;
   --muted:#8A8078;
   --line:#E7E1D6;
   --mauve:#C9A9BC;
 
-  --font-sans:'Inter','Helvetica Neue',Arial,sans-serif;
+  --font-sans:'TT Norms','Helvetica Neue',Arial,sans-serif;
   --font-serif:'Spectral',Georgia,serif;
   --font-script:'Ferffernanda Notes','Caveat',cursive;
 
@@ -54,6 +52,7 @@ body{
   line-height:1.5;
 }
 img{max-width:100%;display:block;}
+button,input,select,textarea{font-family:inherit;}
 a{color:inherit;text-decoration:none;}
 
 /* ---------- helpers ---------- */
@@ -218,7 +217,7 @@ h1,h2,h3{margin:0;}
 .waitlist .display{font-size:clamp(28px,4vw,42px);}
 .waitlist p{font-size:16px;line-height:1.6;color:#4A4038;margin:14px 0 0;}
 .waitlist form{display:flex;flex-direction:column;gap:12px;}
-.waitlist input{font-size:15px;padding:15px 18px;border:1px solid #E2A9CE;border-radius:100px;background:#fff;color:var(--ink);font-family:var(--font-sans);}
+.waitlist input{font-size:15px;padding:15px 18px;border:1px solid #D9CDBE;border-radius:100px;background:#fff;color:var(--ink);font-family:var(--font-sans);}
 
 /* ---------- playful bits ---------- */
 .uline{position:relative;display:inline-block;}
@@ -281,8 +280,8 @@ a.ev:hover{transform:translateY(-2px);box-shadow:0 7px 18px rgba(30,26,24,.12);}
 .ev-name{display:block;font-size:13px;font-weight:600;line-height:1.25;}
 .ev-where{display:block;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;opacity:.6;margin-top:6px;}
 .ev-306{background:#DCEBF6;} .ev-306 .ev-time{color:#1f4a5e;}
-.ev-vybe{background:#F2C2DB;} .ev-vybe .ev-time{color:#8E1259;}
-.ev-aera{background:#FBE4EF;} .ev-aera .ev-time{color:#A8326A;}
+.ev-vybe{background:#FAF3DC;} .ev-vybe .ev-time{color:#7E2550;}
+.ev-aera{background:#FAF3DC;} .ev-aera .ev-time{color:#7E2550;}
 .cal-rest .cal-day{border-bottom-color:var(--line);}
 .cal-off{font-family:var(--font-serif);font-style:italic;font-size:13px;color:var(--muted);line-height:1.5;display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;}
 .tap-note{font-size:12.5px;color:var(--muted);font-style:italic;margin:2px 0 22px;}
