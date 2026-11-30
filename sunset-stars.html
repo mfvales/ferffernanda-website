@@ -300,11 +300,22 @@ video{background:#E9E2D8}
  </div>
 </div>
 <script>
+/* Web3Forms access key: emails each Sunset & Stars booking to Fernanda (free plan) */
+var W3F_KEY='3d26cc3f-4614-487e-b3e2-9738e0a92844';
 document.querySelectorAll('form[data-otp]').forEach(function(f){
   f.addEventListener('submit', function(e){
     e.preventDefault();
     var btn=f.querySelector('button[type=submit]'); if(btn){btn.textContent='Sending…';btn.disabled=true;}
-    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+    var isSpot=f.getAttribute('name')==='save-my-spot';
+    var toNetlify=fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).then(function(r){if(!r.ok)throw 0;});
+    var send=toNetlify;
+    if(isSpot && W3F_KEY.indexOf('PASTE')!==0){
+      var d=Object.fromEntries(new FormData(f)); delete d['form-name']; delete d['bot-field'];
+      d.access_key=W3F_KEY; d.subject='New Sunset & Stars booking: '+(d.name||''); d.from_name='ferffernanda.com';
+      var toEmail=fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json();}).then(function(j){if(!j.success)throw 0;});
+      send=Promise.allSettled([toNetlify,toEmail]).then(function(rs){if(rs.every(function(x){return x.status==='rejected';}))throw 0;});
+    }
+    send
       .then(function(){
         if(f.getAttribute('name')==='save-my-spot'){ var pop=document.getElementById('spotPop'); pop.querySelector('.spot-step').style.display='none'; pop.querySelector('.spot-done').style.display='block'; f.reset(); if(btn){btn.textContent='Save my spot ✦';btn.disabled=false;} pop.querySelector('.spot-done [data-close]').focus(); return; }
         var done=f.parentNode.querySelector('.form-done'); if(done){f.style.display='none';done.style.display='flex';} })
