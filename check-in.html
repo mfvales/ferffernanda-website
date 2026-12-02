@@ -241,6 +241,20 @@
 </footer>
 
 <script>
+/* Forms: email each submission to Fernanda via Web3Forms (free), plus Netlify as a backup */
+var W3F_KEY='3d26cc3f-4614-487e-b3e2-9738e0a92844';
+var W3F_SUBJECTS={'save-my-spot':'New Sunset & Stars booking','topic-ideas':'New Deep Dive topic idea','beach-pilates':'New Sunset & Stars reminder sign-up','honest-check-in':'New Honest Check-in'};
+function sendForm(f){
+  var fd=new FormData(f), d=Object.fromEntries(fd), nm=f.getAttribute('name')||'form';
+  if(d['bot-field']) return Promise.resolve();
+  var toNetlify=fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(fd).toString()}).then(function(r){if(!r.ok)throw 0;});
+  delete d['form-name']; delete d['bot-field'];
+  d.access_key=W3F_KEY; d.subject=(W3F_SUBJECTS[nm]||'New form submission')+(d.name?': '+d.name:''); d.from_name='ferffernanda.com'; d.form=nm;
+  var toEmail=fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json();}).then(function(j){if(!j.success)throw 0;});
+  return Promise.allSettled([toNetlify,toEmail]).then(function(rs){if(rs.every(function(x){return x.status==='rejected';}))throw 0;});
+}
+</script>
+<script>
 (function(){
   var form=document.getElementById('checkinForm');
   var errorEl=document.getElementById('ciError');
@@ -318,7 +332,7 @@
     var key=scoreAndTier();
     document.getElementById('resultField').value=TIERS[key].title;
     var btn=form.querySelector('button[type=submit]'); if(btn){btn.textContent='One sec…';btn.disabled=true;}
-    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})
+    sendForm(form)
       .then(function(){ showResult(key); })
       .catch(function(){ showResult(key); });
   });
