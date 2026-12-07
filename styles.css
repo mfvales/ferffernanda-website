@@ -3,7 +3,7 @@
    Shared responsive stylesheet
    ------------------------------------------------------------
    FONTS: TT Norms (sans), Spectral (serif), Ferffernanda Notes (script).
-   COLOURS: plum #7E2550 + pale butter #FAF3DC, same as Sunset & Stars.
+   COLOURS: plum #8E2A5B + pale butter #FAF3DC, same as Sunset & Stars.
    ============================================================ */
 
 @font-face{
@@ -24,7 +24,7 @@
   --ink:#1E1A18;
   --paper:#FDFBF7;
   --cream:#FDFAF3;
-  --pink:#7E2550;
+  --pink:#8E2A5B;
   --soft-pink:#FAF3DC;
   --blush:#FBF5E3;
   --sand:#F2E4D8;
@@ -280,8 +280,8 @@ a.ev:hover{transform:translateY(-2px);box-shadow:0 7px 18px rgba(30,26,24,.12);}
 .ev-name{display:block;font-size:13px;font-weight:600;line-height:1.25;}
 .ev-where{display:block;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;opacity:.6;margin-top:6px;}
 .ev-306{background:#DCEBF6;} .ev-306 .ev-time{color:#1f4a5e;}
-.ev-vybe{background:#FAF3DC;} .ev-vybe .ev-time{color:#7E2550;}
-.ev-aera{background:#FAF3DC;} .ev-aera .ev-time{color:#7E2550;}
+.ev-vybe{background:#FAF3DC;} .ev-vybe .ev-time{color:#8E2A5B;}
+.ev-aera{background:#FAF3DC;} .ev-aera .ev-time{color:#8E2A5B;}
 .cal-rest .cal-day{border-bottom-color:var(--line);}
 .cal-off{font-family:var(--font-serif);font-style:italic;font-size:13px;color:var(--muted);line-height:1.5;display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;}
 .tap-note{font-size:12.5px;color:var(--muted);font-style:italic;margin:2px 0 22px;}
