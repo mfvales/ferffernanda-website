@@ -297,7 +297,8 @@ function o(e){if(e)e.preventDefault();pop.querySelector('.spot-step').style.disp
 function c(){pop.style.display='none';document.body.style.overflow='';}
 document.querySelectorAll('[data-open-spot]').forEach(function(b){b.addEventListener('click',o);});
 pop.addEventListener('click',function(e){if(e.target===pop||e.target.closest('[data-close]'))c();});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});})();
+document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});
+if(/^#(notify|list|waitlist)$/i.test(location.hash))o();})();
 </script>
 </body>
 </html>
